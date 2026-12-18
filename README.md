@@ -1,11 +1,11 @@
 <!-- mk-public-catalog-v1 -->
 <p><img src="isotipo.svg" width="64" alt="musuq kancha"></p>
 
-# musuq kancha #4
+# musuq kancha 4.4
 
 **Cartografía del mercado italiano**
 
-Desarrollo experimental · ficha pública
+Desarrollo experimental · documentación pública · acceso pendiente de validación
 
 [Ver ficha oficial](https://musuq-kancha.pages.dev/#/ficha/sistema-value-it) · [Colección de instrumentos](https://github.com/laburbanrisk/laburbanrisk)
 
@@ -25,7 +25,9 @@ Figura de referencia; áreas grises sin valor disponible. No se afirma acceso p�
 
 ## Acceso
 
-Esta es la documentación pública del instrumento #4. No contiene el motor, las bases de datos ni credenciales.
+Esta es la documentación pública del instrumento 4.4. No contiene el motor, las bases de datos ni credenciales.
+
+Acceso interactivo pendiente de validación; la documentación no equivale a una aplicación liberada.
 
 ---
 
